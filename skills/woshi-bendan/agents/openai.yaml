@@ -1,0 +1,4 @@
+interface:
+  display_name: "我是笨蛋"
+  short_description: "只问一句“这是什么”，先看懂一个例子，再试着自己判断新情况"
+  default_prompt: "请用 $woshi-bendan 教我下面这个陌生概念，先让我看懂它能解决什么问题。"
