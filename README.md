@@ -1,178 +1,115 @@
-<p align="center">
-  <img src="assets/cover.jpg" width="100%" alt="我是笨蛋。一颗戴眼镜的蛋，正把一团乱线理成一盏亮起来的灯。">
-</p>
-
-<h2 align="center">我本来只有一个词没懂。<br>问完 AI，变成了九个。</h2>
+![我是笨蛋](assets/cover.jpg)
 
 <p align="center">
-  <strong>《我是笨蛋》是个中文自学 Skill。</strong><br>
-  从一个例子讲起，讲到你能自己往下推。
+  <a href="#install">快速开始</a> ·
+  <a href="https://github.com/NEMO-Bio/woshi-bendan/releases/latest/download/woshi-bendan.zip">下载 Skill</a> ·
+  <a href="docs/deepseek.md">DeepSeek</a> ·
+  <a href="examples/README.md">问答对比</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/NEMO-Bio/woshi-bendan/releases/latest/download/woshi-bendan.zip"><strong>下载 Skill</strong></a>
-  · <a href="#install">怎么装</a>
-  · <a href="#lessons">挑一堂课</a>
-  · <a href="examples/README.md">七组对照</a>
-</p>
+## 这是什么
 
-## “不可靠叙述者”，就是小说里有人撒谎吗？
+**《我是笨蛋》是一个用于跨领域学习新知识的 Skill。** 中文问，中文答。[英文问，英文答。](examples/english.md)
 
-有种解释，读到一半就得另开三个窗口查词。下面这句是我写的反例。
+我跟 AI 说「讲简单点」，它经常把答案写得更短。可我没听懂的，恰好是它省掉的那几步。
 
-> 当叙述主体的认知、事实陈述或价值判断与隐含作者确立的文本规范产生偏离时，读者需借助叙事反讽识别其不可靠性。
+比如，一个没学过微积分的人想看懂热传导方程。能不能从一根铁棒怎么传热讲起，最后把公式也讲明白？
 
-**用《我是笨蛋》问同一个问题，先读两句小说。**
+这就是我做《我是笨蛋》的原因。**台阶要矮，楼层不能少。**
 
-> 我一向尊重女儿的选择。她想报美院，我怕她将来后悔，趁她睡着，把志愿改成了医学院。
+## 纯文本 AI 教学的三大天敌
 
-这位父亲可能句句都出自真心。可你越相信他偷偷改了志愿，就越难相信他那句“我一向尊重女儿的选择”。
+### 1. 一次性信息倾倒（Information Dump）
 
-讲故事的人叫叙述者。故事里的细节让你有理由怀疑他的描述或判断，他就是**不可靠叙述者**。
+你随口问了一句「Transformer 是什么？」AI 从诞生背景一路写到优缺点和应用场景，洋洋洒洒一两千字。
 
-<details>
-<summary><strong>换成女儿来讲，父亲却故意撒谎。这回叙述者还不可靠吗？</strong>　点开看</summary>
+> 词嵌入 → 位置编码 → Q、K、V → 多头自注意力 → 残差连接 → 层归一化 → 前馈网络……
 
-父亲逢人就说“志愿是她自己改的”。女儿完全可以把父亲撒谎的经过讲得很可靠。
+读到第三段，你已经得往回翻两次，找刚才那个 Q 是什么意思。
 
-下次读小说，先看看是谁在讲，再找一找，故事里有没有什么细节让你怀疑这个人的讲法。
+老师写板书会停笔，看到学生皱眉还会回头补一句。聊天窗口里，AI 一口气就能讲完整节课。可我们的[工作记忆（Working Memory）](docs/teaching.md#设计参考)一次只能处理少量陌生信息。光是记住这些新词就够费劲了，哪还有精力想清它们之间的关系？
 
-[读两份完整回答](examples/literature.md)
+**《我是笨蛋》先讲一件事。** 模型读到「卡」这个字时，怎么用上前面「银行」这两个字？第一轮通常用一屏讲清楚。想看公式时，再沿着这句话讲 Q、K、V 各自做了什么。
 
-</details>
+### 2. 维基百科式倒序（Encyclopedic Inversion）
+
+> 偏微分方程是含有未知多元函数的偏导数的方程。
+
+定义是对的。往下看，第一节讲分类，第二节列性质，好不容易翻到例子，你还在查第一句里的「多元函数」和「偏导数」。
+
+这种顺序很适合查词典。学过的人看到定义，马上能想起几个例子。初学者连一个例子都没见过，往往只能先背下来。**一本书读完才看得懂的那句话，偏偏被放在了第一行。**
+
+**《我是笨蛋》把顺序倒过来。** 先在铁棒上放一排温度计。盯住一支，每秒读一次，看的是同一处的温度随时间怎么变。拍张照，同时读出整排数字，看的是同一时刻的温度沿铁棒怎么变。
+
+一次固定位置，一次固定时间。把其中一个变量固定住，温度随另一个变量在某一点的变化率，就是温度对那个变量的**偏导数**。
+
+### 3. 流畅度幻觉（Illusion of Fluency）
+
+有时候，AI 讲得特别好。你一路读下来，觉得全懂了。朋友问你「那你给我讲讲？」你又把聊天记录翻了出来。
+
+答案摊在眼前时，下一步该看哪里、用什么条件、怎么得出结论，AI 都替你选好了。**你能跟上它的推理，很容易就以为自己也能从头推一遍。** 等到换一道题，连第一步该用哪个条件都拿不准。
+
+**《我是笨蛋》会改一个条件。** 比如你花 50 元买了张不能退的电影票。电影很烂。刚学完「沉没成本」，你知道没必要为了票钱硬撑到散场。
+
+现在影院说，提前走能退 30 元。
+
+**现在决定走不走，50 元里有多少钱还得算进去？**
+
+<a name="lessons"></a>
+
+## 效果对比
+
+同一道题，在两个独立对话里分别问 Codex。第一题看两种回答怎么开头，第二题看它们怎么追问。点击题目可读全文。
+
+<table>
+  <thead>
+    <tr><th width="50%">直接问</th><th width="50%">用《我是笨蛋》问</th></tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="2" align="center"><a href="examples/attention.md"><strong>什么是注意力机制？Transformer 是什么？</strong></a></td></tr>
+    <tr>
+      <td valign="top">注意力机制是一种按相关程度汇总信息的方法。Transformer 是一种以注意力机制为核心的神经网络架构。两者是零件和整机的关系。</td>
+      <td valign="top">小林去银行办了张<strong>卡</strong>。光看“办了张”，你猜不出是哪种卡。往前看几个字，“银行”就给了你线索。<br><br>模型读到“卡”时，也可以给它能看到的每个词打分，把分数换成比例，再按这些比例把各个词传来的信息加起来。</td>
+    </tr>
+    <tr><td colspan="2" align="center"><a href="examples/economics.md"><strong>什么是沉没成本？电影票都买了，电影很烂，到底该不该看完？</strong></a></td></tr>
+    <tr>
+      <td valign="top">假设电影还剩一小时，你可以问自己，“就算这张票是别人送的，我还愿意再看一小时吗？”</td>
+      <td valign="top">假设电影票花了 50 元，不能退，电影还剩一小时。……要是影院说现在走能退 30 元，情况就变了。<strong>只有那退不了的 20 元是沉没成本。</strong>你还愿意花一小时，再放弃 30 元退款，就为了看个结局吗？</td>
+    </tr>
+  </tbody>
+</table>
+
+[数学](examples/heat.md) · [生物](examples/tumor.md) · [文学](examples/literature.md) · [全部 7 组问答](examples/README.md)
 
 <a name="install"></a>
 
-## 装好就问
+## 快速开始
 
-有 Node.js 的话，在终端运行下面这条命令，按提示选择你用的工具。
+### DeepSeek 网页版或 App
+
+复制[完整提示词](prompts/woshi-bendan.txt)，粘贴到 [DeepSeek](https://chat.deepseek.com/) 的新对话里，末尾加上你的问题，一起发送。其他聊天工具也可以这样用。
+
+使用 DeepSeek Harness 或 API，见 [DeepSeek 接入指南](docs/deepseek.md)。
+
+### Codex 或 Claude Code
+
+装好 Node.js 后，在终端运行以下命令。
 
 ```bash
 npx skills add NEMO-Bio/woshi-bendan -g
 ```
 
-也可以[下载压缩包](https://github.com/NEMO-Bio/woshi-bendan/releases/latest/download/woshi-bendan.zip)，解压后把整个 `woshi-bendan` 文件夹放到下表的目录，开一个新对话。
+也可以[下载 ZIP](https://github.com/NEMO-Bio/woshi-bendan/releases/latest/download/woshi-bendan.zip)，解压后把整个 `woshi-bendan` 文件夹放到 [Codex](https://learn.chatgpt.com/docs/build-skills) 的 `~/.agents/skills/` 或 [Claude Code](https://code.claude.com/docs/en/skills) 的 `~/.claude/skills/` 目录。
 
-| 工具 | 手动安装目录 | 调用 |
-| :--- | :--- | :--- |
-| [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/` | `$woshi-bendan` |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `/woshi-bendan` |
+开一个新对话，试着问一句。
 
-把问题接在调用名后面就行。比如在 Codex 里试试这句。
+- **Codex**　`$woshi-bendan 什么是切分音？`
+- **Claude Code**　`/woshi-bendan What is syncopation?`
 
-```text
-$woshi-bendan 给铁棒的一头加热，多久后另一头会烫手？听说这能用偏微分方程算，怎么算的？
-```
+## 适用场景
 
-**只用普通聊天窗口？** 打开 [SKILL.md](skills/woshi-bendan/SKILL.md)，从“我是笨蛋”标题开始复制正文，粘贴进对话，末尾加上你的问题就能试。
+- **跨领域入门**　「我没有物理基础，拓扑绝缘体是什么？」
+- **补上推导过程**　「前两行我都看懂了，第三行的『显然』是怎么算出来的？」
+- **检验理解**　「出道题让我试试。等我说完理由再告诉我对不对。」
 
-## AI 讲课，最怕这三件事
-
-| 你可能也遇到过 | 《我是笨蛋》怎么教 |
-| :--- | :--- |
-| **信息倾倒**<br> 我刚问它有什么用，它已经讲到第五种分类了。 | 先挑一个你读完就能做的判断。第一轮通常用一屏讲明白，要推导时再沿着这个例子往深处走。 |
-| **百科式开场**<br> 等我看懂定义，大概也用不着问了。 | 先把事情摆在眼前。谁做了什么，发生了什么变化？等你看出其中的关系，再告诉你课本上管它叫什么。 |
-| **读着全懂，合上全忘**<br> 换道题，连第一步都不知道。 | 改一个条件，让两种理解得出不同答案。像刚才那样，只换个讲故事的人，你就能自己检查有没有弄懂。 |
-
-发出回答前，AI 还得**把自己刚教的办法拿去试一道容易做错的题**。如果学生照做也会推错，就把漏掉的条件补回原句。
-
-<a name="lessons"></a>
-
-## 挑一堂你没学过的课
-
-下面摘编自 Codex 的试讲。先猜一猜，点开看答案。每题都附了两份完整回答。
-
-<details>
-<summary><strong>计算机 · 把“银行”换成“健身房”，模型眼里的“卡”变了吗？</strong></summary>
-
-小林去银行办了张**卡**。
-
-光看“办了张”，你猜不出是哪种卡。往前看几个字，“银行”就给了你线索。
-
-处理“卡”时，模型可以给它能看到的各个词打分，把分数换成权重，再按权重把各个词传来的信息加起来。这种按需取用信息的办法叫**注意力机制**。
-
-把“银行”换成“健身房”。就算我们刻意让各个词的权重保持不变，传给“卡”的信息也已经变了。现在你想到的，多半是会员卡。
-
-[继续看 Transformer 怎么用它](examples/attention.md) · [原论文](https://arxiv.org/abs/1706.03762)
-
-</details>
-
-<details>
-<summary><strong>数学与物理 · 铁棒左边热，右边冷，中间一定会升温吗？</strong></summary>
-
-假设一根均匀的细铁棒只沿棒身传热，没有内部热源。盯住中间一小段，每秒流进的热量比流出的多，它就升温。两者相等，热量一直穿过它，它的温度却暂时不变。
-
-**定格在同一时刻**，你能看出温度沿棒身降得多陡。**盯住同一个位置**，你能看出温度随时间变得多快。每次固定一个变量，看另一个方向的变化率，就用到了偏导数。
-
-温度降得越陡，热量就传得越快。要看中间这一小段会不会升温，就得比较它两头的温度坡度。把这条规律写成方程，就得到了热传导方程。
-
-它是**偏微分方程**的一种。知道铁棒的尺寸、材料、初始温度和两端怎样加热或散热，就能算出加热五分钟后，离加热端十厘米的地方有多热。
-
-[看完整讲解和公式](examples/heat.md)
-
-</details>
-
-<details>
-<summary><strong>生物 · 免疫细胞明明进了肿瘤，怎么还碰不到癌细胞？</strong></summary>
-
-研究人员在肺癌组织切片里看到，一种叫 T 细胞的免疫细胞常常沿着胶原纤维走。纤维紧密地围着一团癌细胞时，许多 T 细胞就顺着边缘走，很难钻进去。把这张纤维网松开一些后，能接触到癌细胞的 T 细胞就多了。[肺癌组织切片研究](https://www.jci.org/articles/view/45817)
-
-这些免疫细胞、纤维、附近的血管和传递信号的分子，都属于**肿瘤微环境**。肿瘤会改变周围的环境，周围的环境也会影响肿瘤的生长和扩散。[美国国家癌症研究所](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/tumor-microenvironment)
-
-所以，即使两块组织里的 T 细胞一样多，还得看它们在哪儿。
-
-[看两种讲法](examples/tumor.md)
-
-</details>
-
-<details>
-<summary><strong>经济学 · 花了 50 元买票，电影烂透了，还要坐到散场吗？</strong></summary>
-
-如果你只是舍不得票钱才硬撑着，**走吧。**
-
-假设票不能退，电影还剩一小时。你现在走，50 元拿不回来。你坐到散场，50 元也拿不回来。像这样，已经付出、现在怎么选都收不回来的代价，就叫**沉没成本**。
-
-如果影院说现在走能退 30 元呢？这时只有退不了的 20 元是沉没成本。你还愿意花一小时，再放弃 30 元退款，就为了看个结局吗？
-
-[看两种讲法](examples/economics.md)
-
-</details>
-
-[CAR-T 会攻击正常细胞吗？](examples/car-t.md)　·　[怎么证明进化论？](examples/evolution.md)
-
-## 它怎么知道我卡在哪儿？
-
-有时它也猜错。好在你只要把自己最后听懂的那句话说出来。
-
-> 我知道平均速度等于总路程除以总时间。去的时候时速 10 公里，回来 20 公里。来回各占一半，为什么不能直接平均成 15？先让我自己想。
-
-这时，老师可以只往前走一步。
-
-> 你说的“各占一半”没错，去和回各占**总路程**的一半。
->
-> 假设去、回各骑 20 公里，中途不停。按这两个速度骑，去程用的时间占**总骑行时间**的几分之几？
-
-想一次听完就直接问。想跟着推，可以加一句“到我能猜的时候，先停一下”。
-
-<details>
-<summary><strong>这几条教法从哪儿来？</strong></summary>
-
-- **给新知识留点地方。** 从认知负荷研究里借来一个取舍原则，先少让初学者同时处理几件陌生的事。[John Sweller，认知负荷与问题解决](https://doi.org/10.1207/s15516709cog1202_4)
-- **先有直觉，再接术语。** 用例子把关系讲清楚，回头再看专业定义。还要查一遍，作者觉得显然的哪一步，读者可能从来没学过。[Kalid Azad 的 ADEPT 方法](https://betterexplained.com/articles/adept-method/) · [Julia Evans 谈令人困惑的解释](https://jvns.ca/blog/confusing-explanations/)
-- **给读者一次自己想的机会。** 看完以后试着凭记忆说出理由，再拿新情境检验。这个设计受到主动提取研究和交互式阅读实践的启发。[Roediger 与 Karpicke 的记忆实验](https://pubmed.ncbi.nlm.nih.gov/16507066/) · [Andy Matuschak 谈阅读](https://andymatuschak.org/books/)
-
-这些是设计思路的来源。你可以直接读完[给 AI 的全部教学指令](skills/woshi-bendan/SKILL.md)，两三分钟就够。
-
-</details>
-
----
-
-## 为什么叫「我是笨蛋」？
-
-有些问题，周围的人好像都懂。我听了三遍，还是没懂，心里就冒出这么一句话。我想有个老师，能让我放心问出那个最基础的问题。
-
-我也希望这个老师能给人一点自由。假如你是程序员，今天来读诗，咱们就先谈诗里的月亮。等你想听，或代码真能帮你想通哪一句，再拿来打比方。
-
-> **不要因为了解一个人，就限制他能够探索的世界。**
-
-如果你也碰到它讲了两遍还没讲懂的东西，欢迎[把那道题留下来](https://github.com/NEMO-Bio/woshi-bendan/issues/new)。附上你从哪一句开始跟丢的，比打个分更有用。
+[完整 Skill](skills/woshi-bendan/SKILL.md) · [教学思路与参考资料](docs/teaching.md) · [反馈问题](https://github.com/NEMO-Bio/woshi-bendan/issues/new)
