@@ -52,35 +52,43 @@
 
 ### 1. One-Shot Information Dump
 
-> **User >** I have no immunology background. How does CAR-T recognize cancer cells, and why does it struggle with solid tumors?
->
-> **Default LLM:** <u>CAR-T cell therapy is one of the most revolutionary breakthroughs in modern oncology, delivering remarkable clinical remissions.</u> <strong>$\color{#cf222e}{\underline{\text{← Acceptance speech before answering}}}$</strong> Normal T cells rely on <u>**MHC**</u> presentation and <u>**TCR**</u> binding; infused CAR-T cells release <u>**perforin**</u> and <u>**granzymes**</u>, yet can trigger <u>**on-target, off-tumor toxicity**</u>, <u>**CRS**</u>, and <u>**ICANS**</u>. In solid tumors, <u>**antigen heterogeneity**</u>, poor <u>**chemokine**</u> trafficking, and an immunosuppressive <u>**TME**</u> rich in <u>**Tregs**</u>, <u>**MDSCs**</u>, <u>**PD-L1**</u>, and <u>**TGF-β**</u> drive rapid <u>**T-cell exhaustion**</u>... <strong>$\color{#cf222e}{\underline{\text{← 13 ungrounded terms in one breath}}}$</strong>
+```text
+User > I have no immunology background. How does CAR-T recognize cancer cells, and why does it struggle with solid tumors?
+```
+
+**Default LLM:** <u>CAR-T cell therapy is one of the most revolutionary breakthroughs in modern oncology, delivering remarkable clinical remissions.</u> <strong>$\color{#cf222e}{\underline{\text{← Acceptance speech before answering}}}$</strong> Normal T cells rely on <u>**MHC**</u> presentation and <u>**TCR**</u> binding; infused CAR-T cells release <u>**perforin**</u> and <u>**granzymes**</u>, yet can trigger <u>**on-target, off-tumor toxicity**</u>, <u>**CRS**</u>, and <u>**ICANS**</u>. In solid tumors, <u>**antigen heterogeneity**</u>, poor <u>**chemokine**</u> trafficking, and an immunosuppressive <u>**TME**</u> rich in <u>**Tregs**</u>, <u>**MDSCs**</u>, <u>**PD-L1**</u>, and <u>**TGF-β**</u> drive rapid <u>**T-cell exhaustion**</u>... <strong>$\color{#cf222e}{\underline{\text{← 13 ungrounded terms in one breath}}}$</strong>
 
 <br />
 
 ### 2. Encyclopedic Inversion
 
-> **User >** I haven't studied PDEs. What is the heat equation $\frac{\partial T}{\partial t} = \alpha \frac{\partial^2 T}{\partial x^2}$ actually describing?
->
-> **Default LLM:** <u>**A partial differential equation is an equation involving partial derivatives of an unknown multivariable function, classified into elliptic, parabolic, and hyperbolic types.**</u> <strong>$\color{#cf222e}{\underline{\text{← Line 1 requires finishing the book first}}}$</strong> The heat equation is a canonical parabolic PDE where <u>$T(x,t)$ denotes the temperature field, $\frac{\partial T}{\partial t}$ the first temporal partial derivative, $\alpha$ the thermal diffusivity, and $\frac{\partial^2 T}{\partial x^2}$ the second spatial derivative</u>... <strong>$\color{#cf222e}{\underline{\text{← Symbol roll-call before a single concrete instance}}}$</strong>
+```text
+User > I haven't studied PDEs. What is the heat equation ∂T/∂t = α ∂²T/∂x² actually describing?
+```
+
+**Default LLM:** <u>**A partial differential equation is an equation involving partial derivatives of an unknown multivariable function, classified into elliptic, parabolic, and hyperbolic types.**</u> <strong>$\color{#cf222e}{\underline{\text{← Line 1 requires finishing the book first}}}$</strong> The heat equation is a canonical parabolic PDE where <u>$T(x,t)$ denotes the temperature field, $\frac{\partial T}{\partial t}$ the first temporal partial derivative, $\alpha$ the thermal diffusivity, and $\frac{\partial^2 T}{\partial x^2}$ the second spatial derivative</u>... <strong>$\color{#cf222e}{\underline{\text{← Symbol roll-call before a single concrete instance}}}$</strong>
 
 <br />
 
 ### 3. Illusion of Fluency
 
-> **User >** How does self-attention work in a Transformer?
->
-> **Default LLM:** ...it computes <u>**Query–Key dot products**</u>, applies <u>**Softmax normalization**</u>, and computes a <u>**weighted Value sum**</u> across multiple heads to capture syntactic and semantic dependencies. <u>**This eliminates sequential bottlenecks and powers modern LLMs.**</u> <strong>$\color{#cf222e}{\underline{\text{← Reads so smoothly you mistake following for mastery}}}$</strong>
->
-> *Close the tab. A friend asks: "If you scramble the word order, does pure self-attention notice?"* <strong>$\color{#cf222e}{\underline{\text{← Flip one condition and you reach back for the chat log}}}$</strong>
+```text
+User > How does self-attention work in a Transformer?
+```
+
+**Default LLM:** ...it computes <u>**Query–Key dot products**</u>, applies <u>**Softmax normalization**</u>, and computes a <u>**weighted Value sum**</u> across multiple heads to capture syntactic and semantic dependencies. <u>**This eliminates sequential bottlenecks and powers modern LLMs.**</u> <strong>$\color{#cf222e}{\underline{\text{← Reads so smoothly you mistake following for mastery}}}$</strong>
+
+Close the tab. A friend asks: "If you scramble the word order, does pure self-attention notice?" <strong>$\color{#cf222e}{\underline{\text{← Flip one condition and you reach back for the chat log}}}$</strong>
 
 <br />
 
 ### +1. Infantilization & Memory Hijacking
 
-> **User >** That was too dense—make it simpler.
->
-> **Default LLM:** <u>**Think of CAR-T cells as GPS-guided immune police hunting down bad-guy cancer cells!**</u> <strong>$\color{#cf222e}{\underline{\text{← Lowered the step by demolishing the building}}}$</strong> Also, since I see you write Python, <u>**you can think of immune recognition as JWT auth in microservices and evolution as Git branch merges**</u>... <strong>$\color{#cf222e}{\underline{\text{← Traps your curiosity inside your job title}}}$</strong>
+```text
+User > That was too dense—make it simpler.
+```
+
+**Default LLM:** <u>**Think of CAR-T cells as GPS-guided immune police hunting down bad-guy cancer cells!**</u> <strong>$\color{#cf222e}{\underline{\text{← Lowered the step by demolishing the building}}}$</strong> Also, since I see you write Python, <u>**you can think of immune recognition as JWT auth in microservices and evolution as Git branch merges**</u>... <strong>$\color{#cf222e}{\underline{\text{← Traps your curiosity inside your job title}}}$</strong>
 
 <br />
 

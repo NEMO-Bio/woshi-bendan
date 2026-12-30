@@ -52,35 +52,43 @@
 
 ### 1. 一次性信息倾倒
 
-> **用户 >** 我对免疫学是外行，CAR-T 怎么认出癌细胞的？为什么对实体瘤效果差很多？
->
-> **默认 LLM：** <u>CAR-T 疗法是近十几年肿瘤治疗领域最具突破性的技术之一，创造了“一次回输、临床治愈”的奇迹。</u> <strong>$\color{#cf222e}{\underline{\text{← 先替科学界发表获奖感言}}}$</strong> 普通 T 细胞需要对方把蛋白摆在 <u>**MHC 展台**</u> 上，再用 <u>**TCR**</u> 识别；CAR-T 回输后会释放 <u>**穿孔素**</u>、<u>**颗粒酶**</u>，但可能引发 <u>**On-target, off-tumor toxicity**</u>、<u>**CRS**</u> 与 <u>**ICANS**</u>。面对实体瘤时，由于 <u>**肿瘤异质性**</u>、缺乏 <u>**趋化因子**</u> 以及恶劣的 <u>**TME**</u>，肿瘤会招募 <u>**Treg**</u>、<u>**MDSC**</u> 并释放 <u>**PD-L1**</u> 与 <u>**TGF-β**</u>，最终导致 <u>**T 细胞耗竭**</u>…… <strong>$\color{#cf222e}{\underline{\text{← 一屏连砸 13 个陌生术语，读到第三段已忘第一个}}}$</strong>
+```text
+用户 > 我对免疫学是外行，CAR-T 怎么认出癌细胞的？为什么对实体瘤效果差很多？
+```
+
+**默认 LLM：** <u>CAR-T 疗法是近十几年肿瘤治疗领域最具突破性的技术之一，创造了“一次回输、临床治愈”的奇迹。</u> <strong>$\color{#cf222e}{\underline{\text{← 先替科学界发表获奖感言}}}$</strong> 普通 T 细胞需要对方把蛋白摆在 <u>**MHC 展台**</u> 上，再用 <u>**TCR**</u> 识别；CAR-T 回输后会释放 <u>**穿孔素**</u>、<u>**颗粒酶**</u>，但可能引发 <u>**On-target, off-tumor toxicity**</u>、<u>**CRS**</u> 与 <u>**ICANS**</u>。面对实体瘤时，由于 <u>**肿瘤异质性**</u>、缺乏 <u>**趋化因子**</u> 以及恶劣的 <u>**TME**</u>，肿瘤会招募 <u>**Treg**</u>、<u>**MDSC**</u> 并释放 <u>**PD-L1**</u> 与 <u>**TGF-β**</u>，最终导致 <u>**T 细胞耗竭**</u>…… <strong>$\color{#cf222e}{\underline{\text{← 一屏连砸 13 个陌生术语，读到第三段已忘第一个}}}$</strong>
 
 <br />
 
 ### 2. 维基百科式倒序
 
-> **用户 >** 我没学过偏微分方程，热传导方程 $\frac{\partial T}{\partial t} = \alpha \frac{\partial^2 T}{\partial x^2}$ 到底在讲什么？
->
-> **默认 LLM：** <u>**偏微分方程是含有未知多元函数的偏导数的方程，按性质可分为椭圆型、抛物型和双曲型。**</u> <strong>$\color{#cf222e}{\underline{\text{← 第一行得等你把整本书读完才看得懂}}}$</strong> 热传导方程是物理学和工程领域最核心的抛物型方程之一，其中 <u>$T(x,t)$ 为温度场，$\frac{\partial T}{\partial t}$ 为时间一阶偏导，$\alpha$ 为热扩散系数，$\frac{\partial^2 T}{\partial x^2}$ 为空间二阶偏导</u>…… <strong>$\color{#cf222e}{\underline{\text{← 一个例子没见，先把符号表报一遍菜名}}}$</strong>
+```text
+用户 > 我没学过偏微分方程，热传导方程 ∂T/∂t = α ∂²T/∂x² 到底在讲什么？
+```
+
+**默认 LLM：** <u>**偏微分方程是含有未知多元函数的偏导数的方程，按性质可分为椭圆型、抛物型和双曲型。**</u> <strong>$\color{#cf222e}{\underline{\text{← 第一行得等你把整本书读完才看得懂}}}$</strong> 热传导方程是物理学和工程领域最核心的抛物型方程之一，其中 <u>$T(x,t)$ 为温度场，$\frac{\partial T}{\partial t}$ 为时间一阶偏导，$\alpha$ 为热扩散系数，$\frac{\partial^2 T}{\partial x^2}$ 为空间二阶偏导</u>…… <strong>$\color{#cf222e}{\underline{\text{← 一个例子没见，先把符号表报一遍菜名}}}$</strong>
 
 <br />
 
 ### 3. 流畅度幻觉
 
-> **用户 >** Transformer 的自注意力机制是怎么工作的？
->
-> **默认 LLM：** ……拿 Query 和每个 Key <u>**算相关度**</u>、用 Softmax <u>**归一化成权重**</u>、再把 Value <u>**加权融合**</u>，随后通过多头注意力并行提取语法、指代与语义特征。<u>**既解决了“健忘症”，又能并行计算，成为后来大语言模型爆发的基石。**</u> <strong>$\color{#cf222e}{\underline{\text{← 全程丝滑代劳，读完频频点头以为懂了}}}$</strong>
->
-> *合上窗口，朋友追问一句“那把词序打乱，纯自注意力算出来会变吗？”* <strong>$\color{#cf222e}{\underline{\text{← 换个条件立刻卡壳，只能回头翻聊天记录}}}$</strong>
+```text
+用户 > Transformer 的自注意力机制是怎么工作的？
+```
+
+**默认 LLM：** ……拿 Query 和每个 Key <u>**算相关度**</u>、用 Softmax <u>**归一化成权重**</u>、再把 Value <u>**加权融合**</u>，随后通过多头注意力并行提取语法、指代与语义特征。<u>**既解决了“健忘症”，又能并行计算，成为后来大语言模型爆发的基石。**</u> <strong>$\color{#cf222e}{\underline{\text{← 全程丝滑代劳，读完频频点头以为懂了}}}$</strong>
+
+合上窗口，朋友追问一句“那把词序打乱，纯自注意力算出来会变吗？” <strong>$\color{#cf222e}{\underline{\text{← 换个条件立刻卡壳，只能回头翻聊天记录}}}$</strong>
 
 <br />
 
 ### +1. 盲目降智与记忆绑架
 
-> **用户 >** 刚才太难了，讲简单点。
->
-> **默认 LLM：** <u>**CAR-T 就像装了 GPS 制导雷达的免疫特种兵，专门精准追杀癌细胞坏蛋！**</u> <strong>$\color{#cf222e}{\underline{\text{← 台阶放矮了，楼直接拆成平房}}}$</strong> 另外，看你之前写过 Python，<u>**你可以把免疫识别想象成微服务里的 JWT 鉴权，把进化树想象成 Git 分支合并**</u>…… <strong>$\color{#cf222e}{\underline{\text{← 记住你干哪行，就把整个世界焊死在工位上}}}$</strong>
+```text
+用户 > 刚才太难了，讲简单点。
+```
+
+**默认 LLM：** <u>**CAR-T 就像装了 GPS 制导雷达的免疫特种兵，专门精准追杀癌细胞坏蛋！**</u> <strong>$\color{#cf222e}{\underline{\text{← 台阶放矮了，楼直接拆成平房}}}$</strong> 另外，看你之前写过 Python，<u>**你可以把免疫识别想象成微服务里的 JWT 鉴权，把进化树想象成 Git 分支合并**</u>…… <strong>$\color{#cf222e}{\underline{\text{← 记住你干哪行，就把整个世界焊死在工位上}}}$</strong>
 
 <br />
 
