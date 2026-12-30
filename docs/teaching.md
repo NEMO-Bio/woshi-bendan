@@ -14,7 +14,7 @@
 
 ### 1. Siegfried Engelmann 与 Douglas Carnine｜无歧义传达与例证编排
 
-在《*Theory of Instruction: Principles and Applications*》中，Engelmann 与 Carnine 提出了一条很严厉的判断标准：任何一组例证都在向学习者传递隐含规则；只要例证编排有漏洞，学习者哪怕全神贯注，也会“逻辑严密地”归纳出一条错误规则。
+在[《*Theory of Instruction: Principles and Applications*》](https://nifdi.org/resources/store/product/theory-of-instruction-principles-and-applications-detail)中，Engelmann 与 Carnine 提出了一条很严厉的判断标准：任何一组例证都在向学习者传递隐含规则；只要例证编排有漏洞，学习者哪怕全神贯注，也会“逻辑严密地”归纳出一条错误规则。
 
 他们的四条核心原则被直接用进了讲解规则里：
 
@@ -43,7 +43,7 @@ ADEPT 把一次完整理解拆成五个互补视角：
 
 ### 3. Steven Pinker 与 Joseph Williams｜知识的诅咒、动作与句间衔接
 
-Steven Pinker 在《*The Sense of Style*》里把专家写不明白的根源称为**知识的诅咒（Curse of Knowledge）**：内行早已把一长串具体动作压缩成一个抽象名词，写出来觉得严丝合缝，外行看到的却是一排紧锁的黑箱。Joseph Williams 在《*Style: Lessons in Clarity and Grace*》中，则给出了能直接落到句子层面的改写方法。
+Steven Pinker 在[《*The Sense of Style*》](https://stevenpinker.com/publications/sense-style-thinking-persons-guide-writing-21st-century)里把专家写不明白的根源称为**知识的诅咒（Curse of Knowledge）**：内行早已把一长串具体动作压缩成一个抽象名词，写出来觉得严丝合缝，外行看到的却是一排紧锁的黑箱。Joseph Williams 在[《*Style: Lessons in Clarity and Grace*》](https://en.wikipedia.org/wiki/Style:_Lessons_in_Clarity_and_Grace)中，则给出了能直接落到句子层面的改写方法。
 
 结合 John Sweller 关于工作记忆（Working Memory）容量限制的研究，我们把这两套方法整理成了四条写作要求：
 
@@ -56,7 +56,7 @@ Steven Pinker 在《*The Sense of Style*》里把专家写不明白的根源称�
 
 ### 4. Andy Matuschak 与 Michael Nielsen｜渐进披露、主动提取与微预测
 
-在《[*Why Books Don’t Work*](https://andymatuschak.org/books/)》与《*How Can We Develop Transformative Tools for Thought?*》中，Andy Matuschak 与 Michael Nielsen 指出了一个很普遍的现象——**流畅度幻觉（Illusion of Fluency）**（也与 [Roediger 与 Karpicke 关于测试效应的经典实验](https://pubmed.ncbi.nlm.nih.gov/16507066/)相互印证）：一篇讲解写得行云流水时，读者顺着作者铺好的路标一路点头，以为自己已经掌握；可一旦撤掉提示、换一个数字或条件，连第一步该找哪个依据都无从下手。
+在《[*Why Books Don’t Work*](https://andymatuschak.org/books/)》与《[*How Can We Develop Transformative Tools for Thought?*](https://numinous.productions/ttft/)》中，Andy Matuschak 与 Michael Nielsen 指出了一个很普遍的现象——**流畅度幻觉（Illusion of Fluency）**（也与 [Roediger 与 Karpicke 关于测试效应的经典实验](https://pubmed.ncbi.nlm.nih.gov/16507066/)相互印证）：一篇讲解写得行云流水时，读者顺着作者铺好的路标一路点头，以为自己已经掌握；可一旦撤掉提示、换一个数字或条件，连第一步该找哪个依据都无从下手。
 
 围绕这个问题，对话里设计了四个具体做法：
 
@@ -86,7 +86,7 @@ Julia Evans 在《[*Patterns in Confusing Explanations*](https://jvns.ca/blog/co
 
 ## 为什么 v2.1.0 收拢为「1 主核 + 2 冷路径」
 
-早期的 v2.0 曾尝试把教学方法拆成 5 个独立的参考文件（机制、对比、公式桥接、练习、证据）。但在真实硬知识问答里，我们很快发现：**前几类能力在一次好讲解里根本不是彼此分开的，而是同时在起作用。**
+早期的 v2.0 曾尝试把教学方法拆成 5 个独立的参考文件（机制、对比、公式桥接、练习、证据）。但在真实的跨领域知识问答里，我们很快发现：**前几类能力在一次好讲解里根本不是彼此分开的，而是同时在起作用。**
 
 以[热传导方程](../examples/heat.md)或 [Transformer 矩阵公式](../examples/attention.md)为例：一次 800 字左右的回答，几乎在同一段话里同时用到了——
 - Julia Evans 的**问题先行与隐藏前提**；

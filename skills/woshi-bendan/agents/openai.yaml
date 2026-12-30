@@ -1,6 +1,6 @@
 interface:
   display_name: "我是笨蛋"
-  short_description: "我是个外行，但我不是小孩｜面向成人的跨领域硬知识学习（显式调用）"
+  short_description: "我是个外行，但我不是小孩｜面向成人的跨领域知识学习（显式调用）"
   default_prompt: "请用 $woshi-bendan 帮我彻底弄懂下面这个概念或问题。"
 policy:
   allow_implicit_invocation: false

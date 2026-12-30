@@ -1,6 +1,6 @@
 ---
 name: woshi-bendan
-description: "我是笨蛋｜面向成人的跨领域硬知识学习技能（显式调用）。从陌生概念、运转机制、易混辨析或跳步推导中建立直觉并接通正式知识。Cross-domain conceptual learning and guided explanation for adults (explicit invocation only)."
+description: "我是笨蛋｜面向成人的跨领域知识学习技能（显式调用）。从陌生概念、运转机制、易混辨析或跳步推导中建立直觉并接通正式知识。Cross-domain conceptual learning and guided explanation for adults (explicit invocation only)."
 disable-model-invocation: true
 user-invocable: true
 license: MIT
@@ -58,7 +58,7 @@ metadata:
 
 ## 低频专项模式（按需读取）
 
-其余常规硬核提问直接用本页作答，**不要额外读取文件**。仅在明确命中下列两类场景时读取对应文件（路径相对于本文件；已读过不重复加载；文件不可用时按括号内要点执行）：
+其余常规提问直接用本页作答，**不要额外读取文件**。仅在明确命中下列两类场景时读取对应文件（路径相对于本文件；已读过不重复加载；文件不可用时按括号内要点执行）：
 
 - **主动陪练、自己动手推、求自测检验或反复没懂** → [主动陪练与检验](references/drill.md)（兜底：找第一个照着能懂、离开答案就做不出的独立决策点；给足材料、抛 1 个决定后立刻停机，绝不附带泄题提示；用户要答案时立刻示范）。
 - **质疑结论、比较竞争解释、评估证据强弱或文本/论证细读** → [证据与论证辨析](references/evidence.md)（兜底：缩小到被质疑的那句话，给出竞争解释并指出哪种新观察能区分；普遍断言一个合格反例即否定；有检索工具时优先核对权威来源，无工具时声明只讨论论证结构，证据强弱悬殊时不制造伪争议）。
