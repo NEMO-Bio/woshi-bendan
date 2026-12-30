@@ -2,3 +2,5 @@ interface:
   display_name: "我是笨蛋"
   short_description: "从一句困惑里找出值得学的概念或方法，接着你已经懂的地方往下讲"
   default_prompt: "请用 $woshi-bendan 帮我弄懂下面这个问题。"
+policy:
+  allow_implicit_invocation: false

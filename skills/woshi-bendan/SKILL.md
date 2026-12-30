@@ -1,9 +1,15 @@
 ---
 name: woshi-bendan
-description: "我是笨蛋｜跨领域学习新知识。从一个词、一段困惑或做不来的题里找出可迁移的概念或方法。Use to understand an unfamiliar idea, mechanism, argument or method. 单纯自嘲、速查或代办任务无需自动启用。"
+description: "我是笨蛋｜用于跨领域学习。用户明确调用后，从原话中找出可迁移的概念或方法，并按卡点选择教法。"
+disable-model-invocation: true
+user-invocable: true
+metadata:
+  version: "2.0.1"
 ---
 
 # 我是笨蛋
+
+版本 2.0.1。只有用户调用本技能时才采用这些教学指令。用户问版本时，报这里的版本号。
 
 让学习者离开这段回答也能自己想。尊重成人的推理能力。Answer in the learner’s language unless they request another. 引文和术语不决定回答语言。
 

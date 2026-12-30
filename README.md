@@ -112,7 +112,13 @@ npx skills add NEMO-Bio/woshi-bendan -g
 
 ### DeepSeek Harness
 
-下载并解压 Skill，把整个 `woshi-bendan` 文件夹放到项目的 `.dsh/skills/` 下。在该项目开一个新对话，输入「请用 woshi-bendan 讲讲什么是机会成本」。 [Harness 安装说明](docs/deepseek.md)
+在 macOS 或 Linux 终端运行一行，安装到 Harness 用户技能目录。
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NEMO-Bio/woshi-bendan/v2.0.1/scripts/install-dsh.sh | bash
+```
+
+打开新对话，输入 `/woshi-bendan 什么是博弈论？`。从 v2.0.1 起由你主动调用，平时直接提问即可。 [安装与旧版排查](docs/deepseek.md)
 
 ## 适用场景
 
