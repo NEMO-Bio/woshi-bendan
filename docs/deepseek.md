@@ -10,6 +10,12 @@
 curl -fsSL https://raw.githubusercontent.com/NEMO-Bio/woshi-bendan/v2.1.0/scripts/install-dsh.sh | bash
 ```
 
+如需同时或单独安装配套英文版 `ask-dumb`（`/ask-dumb`），在末尾追加 `-s -- --en` 即可：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NEMO-Bio/woshi-bendan/v2.1.0/scripts/install-dsh.sh | bash -s -- --en
+```
+
 脚本会自动完成以下工作：
 
 - **安装位置**：默认安装到 `~/.dsh/skills/woshi-bendan/`；如果你设置了 `DSH_HOME` 环境变量，则安装到 `$DSH_HOME/skills/woshi-bendan/`。

@@ -1,0 +1,6 @@
+interface:
+  display_name: "AskDumb"
+  short_description: "Ask dumb. Think deep. Cross-domain conceptual learning for adults (explicit invocation only)."
+  default_prompt: "Use $ask-dumb to help me truly understand the following concept or question."
+policy:
+  allow_implicit_invocation: false
